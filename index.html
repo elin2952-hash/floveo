@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FLOVEO — Dear, Winter</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./script.js" defer></script>
+</head>
+<body id="home">
+<header>
+  <a href="#home" class="brand"><img src="./assets/logo.png" alt="FLOVEO 홈"></a>
+  <nav aria-label="메인 메뉴">
+    <a href="#new">NEW</a><a href="#shop">SHOP</a><a href="#collection">COLLECTION</a><a href="#about">ABOUT</a>
+  </nav>
+  <div class="tools"><button id="search">SEARCH</button><span aria-hidden="true">☆</span><button id="bag">BAG<span id="count"></span></button></div>
+</header>
+<main>
+  <div class="campaign">
+    <div class="hero">
+      <img class="model" src="./assets/winter.png" alt="눈 덮인 나뭇가지를 들고 흰색 겨울옷을 입은 모델">
+      <div class="intro">
+        <h1>Dear,<br>Winter</h1>
+        <p>little things to keep you warm.</p>
+        <a class="explore" href="#collection">EXPLORE COLLECTION</a>
+      </div>
+    </div>
+    <section id="collection">
+      <h2>The Winter Wardrobe</h2>
+      <div class="wardrobe"></div>
+    </section>
+  </div>
+  <div class="signature"><span>FLOVEO 2026</span><span>made for colder days.</span><span>INSTAGRAM / CONTACT</span></div>
+  <section id="new">
+    <div><h2>New</h2><h3>Winter Outerwear</h3><p>짙은 네이비와 브라운 퍼가 만나는 후드 아우터.</p><button class="action" data-item="outerwear">SHOP NOW</button></div>
+    <button data-item="outerwear" aria-label="아우터 상세 보기"><img src="./assets/outerwear.png" alt="네이비 후드 아우터"></button>
+  </section>
+  <section id="shop"><h2>Shop</h2><div class="catalog"></div></section>
+  <section id="about">
+    <h2>About</h2>
+    <div><h3>FLOVEO</h3><p>플로베오는 빈티지한 감성의 여성복 브랜드입니다.<br>이번 겨울에는 줄무늬 후디와 네이비 아우터, 리본을 묶은 부츠로 겨울 옷장을 채웠습니다.</p></div>
+  </section>
+</main>
+<footer><span>FLOVEO 2026</span><a href="#home">BACK TO TOP ↑</a></footer>
+<dialog aria-labelledby="heading">
+  <div class="bar"><h2 id="heading"></h2><button id="close" aria-label="닫기">×</button></div>
+  <div id="panel"></div>
+</dialog>
+</body>
+</html>
